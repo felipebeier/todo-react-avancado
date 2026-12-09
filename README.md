@@ -1,19 +1,32 @@
-# React + Vite
+# Todo List Avançada (`todo-react-avancado`)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplicação de lista de tarefas desenvolvida em React para praticar gerenciamento de estado com Context API, hook customizado para persistência em `localStorage`, otimização de renderizações com `useMemo` e `React.memo`, e estilização com abordagem Mobile First.
 
-Currently, two official plugins are available:
+## Funcionalidades
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Adicionar novas tarefas (ignorando entradas vazias)
+- Marcar e desmarcar tarefas como concluídas
+- Remover tarefas
+- Filtrar tarefas por **Todas**, **Pendentes** e **Concluídas**
+- Persistência automática das tarefas no `localStorage` via hook customizado
 
-## React Compiler
+## Tecnologias utilizadas
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+- **React** (`useState`, `useEffect`, `useCallback`, `useMemo`, `createContext`, `useContext`, `React.memo`)
+- **Vite**
+- **JavaScript (ES6+)**
+- **CSS3** (abordagem Mobile First com Media Queries)
 
-Note: This will impact Vite dev & build performances.
-You can also try [the experimental native React Compiler support in plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md#rust-react-compiler) by using `compiler: true` in the plugin options instead of using the Babel plugin.
+## Como rodar localmente
 
-## Expanding the ESLint configuration
+1. Clone o repositório:
+   ```bash
+   git clone [https://github.com/SEU_USUARIO/todo-react-avancado.git](https://github.com/SEU_USUARIO/todo-react-avancado.git)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+2. Acesse a pasta do projeto:
+    cd todo-react-avancado
+3. Instale as dependências:
+    npm install
+4. Inicie o servidor de desenvolvimento:
+    npm run dev
+5. Abra no navegador o endereço exibido no terminal (geralmente http://localhost:5173).
